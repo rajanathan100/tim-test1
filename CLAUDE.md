@@ -2,6 +2,23 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Git workflow
+
+After completing any meaningful unit of work — a feature, a fix, a refactor — commit and push immediately. Never leave unsaved progress locally.
+
+Commit message format:
+- `feat: short description` — new functionality
+- `fix: short description` — bug fix
+- `style: short description` — CSS/visual changes only
+- `refactor: short description` — code restructure, no behaviour change
+- `docs: short description` — documentation only
+
+```bash
+git add <file>
+git commit -m "feat: describe what was done"
+git push
+```
+
 ## Running the project
 
 Open `TicTocToe.html` directly in a browser — no build step, no server, no dependencies.
